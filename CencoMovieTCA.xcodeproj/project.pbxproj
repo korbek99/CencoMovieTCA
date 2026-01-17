@@ -14,6 +14,16 @@
 		D947FC4E2F1B615100F527DC /* CencoMovieTCATests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC4D2F1B615100F527DC /* CencoMovieTCATests.swift */; };
 		D947FC582F1B615100F527DC /* CencoMovieTCAUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC572F1B615100F527DC /* CencoMovieTCAUITests.swift */; };
 		D947FC5A2F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC592F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift */; };
+		D947FC6B2F1B61A500F527DC /* MoviesResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC6A2F1B61A500F527DC /* MoviesResult.swift */; };
+		D947FC6D2F1B61C400F527DC /* APIEndpointModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC6C2F1B61C400F527DC /* APIEndpointModel.swift */; };
+		D947FC6F2F1B61E700F527DC /* webServicesPopular.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC6E2F1B61E700F527DC /* webServicesPopular.swift */; };
+		D947FC712F1B620400F527DC /* webServicesTopRates.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC702F1B620400F527DC /* webServicesTopRates.swift */; };
+		D947FC742F1B624A00F527DC /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC732F1B624A00F527DC /* LaunchView.swift */; };
+		D947FC762F1B626C00F527DC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC752F1B626C00F527DC /* HomeView.swift */; };
+		D947FC782F1B629B00F527DC /* endpointsDev.plist in Resources */ = {isa = PBXBuildFile; fileRef = D947FC772F1B629B00F527DC /* endpointsDev.plist */; };
+		D947FC7A2F1B630A00F527DC /* MoviePopularView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC792F1B630A00F527DC /* MoviePopularView.swift */; };
+		D947FC7C2F1B631C00F527DC /* MovieTopRatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC7B2F1B631C00F527DC /* MovieTopRatesView.swift */; };
+		D947FC7E2F1B632B00F527DC /* MovieDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC7D2F1B632B00F527DC /* MovieDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +54,16 @@
 		D947FC532F1B615100F527DC /* CencoMovieTCAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CencoMovieTCAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D947FC572F1B615100F527DC /* CencoMovieTCAUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CencoMovieTCAUITests.swift; sourceTree = "<group>"; };
 		D947FC592F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CencoMovieTCAUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		D947FC6A2F1B61A500F527DC /* MoviesResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesResult.swift; sourceTree = "<group>"; };
+		D947FC6C2F1B61C400F527DC /* APIEndpointModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpointModel.swift; sourceTree = "<group>"; };
+		D947FC6E2F1B61E700F527DC /* webServicesPopular.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = webServicesPopular.swift; sourceTree = "<group>"; };
+		D947FC702F1B620400F527DC /* webServicesTopRates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = webServicesTopRates.swift; sourceTree = "<group>"; };
+		D947FC732F1B624A00F527DC /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchView.swift; sourceTree = "<group>"; };
+		D947FC752F1B626C00F527DC /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D947FC772F1B629B00F527DC /* endpointsDev.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = endpointsDev.plist; sourceTree = "<group>"; };
+		D947FC792F1B630A00F527DC /* MoviePopularView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviePopularView.swift; sourceTree = "<group>"; };
+		D947FC7B2F1B631C00F527DC /* MovieTopRatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieTopRatesView.swift; sourceTree = "<group>"; };
+		D947FC7D2F1B632B00F527DC /* MovieDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -94,6 +114,11 @@
 		D947FC3B2F1B614F00F527DC /* CencoMovieTCA */ = {
 			isa = PBXGroup;
 			children = (
+				D947FC722F1B622400F527DC /* LauchView */,
+				D947FC692F1B617700F527DC /* EndPoints */,
+				D947FC682F1B616A00F527DC /* Views */,
+				D947FC672F1B616300F527DC /* Models */,
+				D947FC662F1B615C00F527DC /* API */,
 				D947FC3C2F1B614F00F527DC /* CencoMovieTCAApp.swift */,
 				D947FC3E2F1B614F00F527DC /* ContentView.swift */,
 				D947FC402F1B615100F527DC /* Assets.xcassets */,
@@ -125,6 +150,51 @@
 				D947FC592F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift */,
 			);
 			path = CencoMovieTCAUITests;
+			sourceTree = "<group>";
+		};
+		D947FC662F1B615C00F527DC /* API */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC6E2F1B61E700F527DC /* webServicesPopular.swift */,
+				D947FC702F1B620400F527DC /* webServicesTopRates.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		D947FC672F1B616300F527DC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC6A2F1B61A500F527DC /* MoviesResult.swift */,
+				D947FC6C2F1B61C400F527DC /* APIEndpointModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D947FC682F1B616A00F527DC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC752F1B626C00F527DC /* HomeView.swift */,
+				D947FC792F1B630A00F527DC /* MoviePopularView.swift */,
+				D947FC7B2F1B631C00F527DC /* MovieTopRatesView.swift */,
+				D947FC7D2F1B632B00F527DC /* MovieDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D947FC692F1B617700F527DC /* EndPoints */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC772F1B629B00F527DC /* endpointsDev.plist */,
+			);
+			path = EndPoints;
+			sourceTree = "<group>";
+		};
+		D947FC722F1B622400F527DC /* LauchView */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC732F1B624A00F527DC /* LaunchView.swift */,
+			);
+			path = LauchView;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -231,6 +301,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D947FC782F1B629B00F527DC /* endpointsDev.plist in Resources */,
 				D947FC442F1B615100F527DC /* Preview Assets.xcassets in Resources */,
 				D947FC412F1B615100F527DC /* Assets.xcassets in Resources */,
 			);
@@ -257,8 +328,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D947FC712F1B620400F527DC /* webServicesTopRates.swift in Sources */,
 				D947FC3F2F1B614F00F527DC /* ContentView.swift in Sources */,
+				D947FC6D2F1B61C400F527DC /* APIEndpointModel.swift in Sources */,
+				D947FC7C2F1B631C00F527DC /* MovieTopRatesView.swift in Sources */,
+				D947FC7A2F1B630A00F527DC /* MoviePopularView.swift in Sources */,
+				D947FC742F1B624A00F527DC /* LaunchView.swift in Sources */,
+				D947FC6B2F1B61A500F527DC /* MoviesResult.swift in Sources */,
+				D947FC762F1B626C00F527DC /* HomeView.swift in Sources */,
+				D947FC6F2F1B61E700F527DC /* webServicesPopular.swift in Sources */,
 				D947FC3D2F1B614F00F527DC /* CencoMovieTCAApp.swift in Sources */,
+				D947FC7E2F1B632B00F527DC /* MovieDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
