@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D947FC3D2F1B614F00F527DC /* CencoMovieTCAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC3C2F1B614F00F527DC /* CencoMovieTCAApp.swift */; };
+		D947FC3F2F1B614F00F527DC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC3E2F1B614F00F527DC /* ContentView.swift */; };
+		D947FC412F1B615100F527DC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D947FC402F1B615100F527DC /* Assets.xcassets */; };
+		D947FC442F1B615100F527DC /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D947FC432F1B615100F527DC /* Preview Assets.xcassets */; };
+		D947FC4E2F1B615100F527DC /* CencoMovieTCATests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC4D2F1B615100F527DC /* CencoMovieTCATests.swift */; };
+		D947FC582F1B615100F527DC /* CencoMovieTCAUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC572F1B615100F527DC /* CencoMovieTCAUITests.swift */; };
+		D947FC5A2F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FC592F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D947FC4A2F1B615100F527DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D947FC312F1B614F00F527DC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D947FC382F1B614F00F527DC;
+			remoteInfo = CencoMovieTCA;
+		};
+		D947FC542F1B615100F527DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D947FC312F1B614F00F527DC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D947FC382F1B614F00F527DC;
+			remoteInfo = CencoMovieTCA;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D947FC392F1B614F00F527DC /* CencoMovieTCA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CencoMovieTCA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D947FC3C2F1B614F00F527DC /* CencoMovieTCAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CencoMovieTCAApp.swift; sourceTree = "<group>"; };
+		D947FC3E2F1B614F00F527DC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D947FC402F1B615100F527DC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D947FC432F1B615100F527DC /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D947FC492F1B615100F527DC /* CencoMovieTCATests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CencoMovieTCATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D947FC4D2F1B615100F527DC /* CencoMovieTCATests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CencoMovieTCATests.swift; sourceTree = "<group>"; };
+		D947FC532F1B615100F527DC /* CencoMovieTCAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CencoMovieTCAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D947FC572F1B615100F527DC /* CencoMovieTCAUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CencoMovieTCAUITests.swift; sourceTree = "<group>"; };
+		D947FC592F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CencoMovieTCAUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D947FC362F1B614F00F527DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D947FC462F1B615100F527DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D947FC502F1B615100F527DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D947FC302F1B614F00F527DC = {
+			isa = PBXGroup;
+			children = (
+				D947FC3B2F1B614F00F527DC /* CencoMovieTCA */,
+				D947FC4C2F1B615100F527DC /* CencoMovieTCATests */,
+				D947FC562F1B615100F527DC /* CencoMovieTCAUITests */,
+				D947FC3A2F1B614F00F527DC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D947FC3A2F1B614F00F527DC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC392F1B614F00F527DC /* CencoMovieTCA.app */,
+				D947FC492F1B615100F527DC /* CencoMovieTCATests.xctest */,
+				D947FC532F1B615100F527DC /* CencoMovieTCAUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D947FC3B2F1B614F00F527DC /* CencoMovieTCA */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC3C2F1B614F00F527DC /* CencoMovieTCAApp.swift */,
+				D947FC3E2F1B614F00F527DC /* ContentView.swift */,
+				D947FC402F1B615100F527DC /* Assets.xcassets */,
+				D947FC422F1B615100F527DC /* Preview Content */,
+			);
+			path = CencoMovieTCA;
+			sourceTree = "<group>";
+		};
+		D947FC422F1B615100F527DC /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC432F1B615100F527DC /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D947FC4C2F1B615100F527DC /* CencoMovieTCATests */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC4D2F1B615100F527DC /* CencoMovieTCATests.swift */,
+			);
+			path = CencoMovieTCATests;
+			sourceTree = "<group>";
+		};
+		D947FC562F1B615100F527DC /* CencoMovieTCAUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D947FC572F1B615100F527DC /* CencoMovieTCAUITests.swift */,
+				D947FC592F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift */,
+			);
+			path = CencoMovieTCAUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D947FC382F1B614F00F527DC /* CencoMovieTCA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D947FC5D2F1B615100F527DC /* Build configuration list for PBXNativeTarget "CencoMovieTCA" */;
+			buildPhases = (
+				D947FC352F1B614F00F527DC /* Sources */,
+				D947FC362F1B614F00F527DC /* Frameworks */,
+				D947FC372F1B614F00F527DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CencoMovieTCA;
+			productName = CencoMovieTCA;
+			productReference = D947FC392F1B614F00F527DC /* CencoMovieTCA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D947FC482F1B615100F527DC /* CencoMovieTCATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D947FC602F1B615100F527DC /* Build configuration list for PBXNativeTarget "CencoMovieTCATests" */;
+			buildPhases = (
+				D947FC452F1B615100F527DC /* Sources */,
+				D947FC462F1B615100F527DC /* Frameworks */,
+				D947FC472F1B615100F527DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D947FC4B2F1B615100F527DC /* PBXTargetDependency */,
+			);
+			name = CencoMovieTCATests;
+			productName = CencoMovieTCATests;
+			productReference = D947FC492F1B615100F527DC /* CencoMovieTCATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D947FC522F1B615100F527DC /* CencoMovieTCAUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D947FC632F1B615100F527DC /* Build configuration list for PBXNativeTarget "CencoMovieTCAUITests" */;
+			buildPhases = (
+				D947FC4F2F1B615100F527DC /* Sources */,
+				D947FC502F1B615100F527DC /* Frameworks */,
+				D947FC512F1B615100F527DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D947FC552F1B615100F527DC /* PBXTargetDependency */,
+			);
+			name = CencoMovieTCAUITests;
+			productName = CencoMovieTCAUITests;
+			productReference = D947FC532F1B615100F527DC /* CencoMovieTCAUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D947FC312F1B614F00F527DC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					D947FC382F1B614F00F527DC = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					D947FC482F1B615100F527DC = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = D947FC382F1B614F00F527DC;
+					};
+					D947FC522F1B615100F527DC = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = D947FC382F1B614F00F527DC;
+					};
+				};
+			};
+			buildConfigurationList = D947FC342F1B614F00F527DC /* Build configuration list for PBXProject "CencoMovieTCA" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D947FC302F1B614F00F527DC;
+			productRefGroup = D947FC3A2F1B614F00F527DC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D947FC382F1B614F00F527DC /* CencoMovieTCA */,
+				D947FC482F1B615100F527DC /* CencoMovieTCATests */,
+				D947FC522F1B615100F527DC /* CencoMovieTCAUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D947FC372F1B614F00F527DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D947FC442F1B615100F527DC /* Preview Assets.xcassets in Resources */,
+				D947FC412F1B615100F527DC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D947FC472F1B615100F527DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D947FC512F1B615100F527DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D947FC352F1B614F00F527DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D947FC3F2F1B614F00F527DC /* ContentView.swift in Sources */,
+				D947FC3D2F1B614F00F527DC /* CencoMovieTCAApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D947FC452F1B615100F527DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D947FC4E2F1B615100F527DC /* CencoMovieTCATests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D947FC4F2F1B615100F527DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D947FC582F1B615100F527DC /* CencoMovieTCAUITests.swift in Sources */,
+				D947FC5A2F1B615100F527DC /* CencoMovieTCAUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D947FC4B2F1B615100F527DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D947FC382F1B614F00F527DC /* CencoMovieTCA */;
+			targetProxy = D947FC4A2F1B615100F527DC /* PBXContainerItemProxy */;
+		};
+		D947FC552F1B615100F527DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D947FC382F1B614F00F527DC /* CencoMovieTCA */;
+			targetProxy = D947FC542F1B615100F527DC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D947FC5B2F1B615100F527DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D947FC5C2F1B615100F527DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D947FC5E2F1B615100F527DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CencoMovieTCA/Preview Content\"";
+				DEVELOPMENT_TEAM = 2U7FA696SS;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = korbek.CencoMovieTCA;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D947FC5F2F1B615100F527DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CencoMovieTCA/Preview Content\"";
+				DEVELOPMENT_TEAM = 2U7FA696SS;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = korbek.CencoMovieTCA;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D947FC612F1B615100F527DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2U7FA696SS;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = korbek.CencoMovieTCATests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CencoMovieTCA.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CencoMovieTCA";
+			};
+			name = Debug;
+		};
+		D947FC622F1B615100F527DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2U7FA696SS;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = korbek.CencoMovieTCATests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CencoMovieTCA.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CencoMovieTCA";
+			};
+			name = Release;
+		};
+		D947FC642F1B615100F527DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2U7FA696SS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = korbek.CencoMovieTCAUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CencoMovieTCA;
+			};
+			name = Debug;
+		};
+		D947FC652F1B615100F527DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2U7FA696SS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = korbek.CencoMovieTCAUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CencoMovieTCA;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D947FC342F1B614F00F527DC /* Build configuration list for PBXProject "CencoMovieTCA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D947FC5B2F1B615100F527DC /* Debug */,
+				D947FC5C2F1B615100F527DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D947FC5D2F1B615100F527DC /* Build configuration list for PBXNativeTarget "CencoMovieTCA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D947FC5E2F1B615100F527DC /* Debug */,
+				D947FC5F2F1B615100F527DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D947FC602F1B615100F527DC /* Build configuration list for PBXNativeTarget "CencoMovieTCATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D947FC612F1B615100F527DC /* Debug */,
+				D947FC622F1B615100F527DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D947FC632F1B615100F527DC /* Build configuration list for PBXNativeTarget "CencoMovieTCAUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D947FC642F1B615100F527DC /* Debug */,
+				D947FC652F1B615100F527DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D947FC312F1B614F00F527DC /* Project object */;
+}
